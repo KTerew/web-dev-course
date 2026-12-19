@@ -1,0 +1,80 @@
+Requirements Document
+Indicate what you have done and what pages and line numbers do these
+requirements reside (for all of the questions, indicate yes if you completed or no
+if you did not complete it)
+
+• Home page and at least 5 content pages (6 pages or more total)
+
+index.html, cast.html, contact.html, events.html, showtimes.html, tormented.html
+
+• A single external CSS file controlling styles across the site (internal and
+embedded styles may also be used when appropriate)
+
+trobbioTheater.CSS
+
+• Consistent "look and feel" throughout the site (logo, color scheme, layout,
+navigation)
+
+Got it!
+
+• Consistent navigation throughout the site
+
+On top of it!
+
+• Use at least three images in addition to a logo (images should have alternate
+text) Where are the images? What files are they located in and where are the
+lines of code?
+
+I got plenty of images so I will only point to three to not take forever.
+index.html line 24
+showtimes.html line 24
+cast.html line 39
+
+• Include at least three external links. Where are the external links? What files
+are they located in and where are the lines of code?
+
+contact.html line 26 leads to Hollow Knights website
+tormented.html line 45 leads to a Youtube Video
+events.html line 44
+
+• At least one HTML list (ul, ol, or dl) element. Where are the HTML list
+elements? What files are they located in and where are the lines of code?
+index.html lines 15 through 21 
+
+they are on everywebpage as they are the nav bar however another example would be
+
+• At least one HTML table element. Where are the table elements? What files
+are they located in and where are the lines of code?
+
+events.html lines 28 through 59 hold a table element.
+
+• At least one HTML form element w/script for processing form data. Where is
+the form? What file or files are they located in and where are the lines of
+code? It should include JavaScript phone number validation looking for
+dashes after the area code and the first 3 digits of the phone number.
+
+contact.html lines 29 through 35 are the form.
+
+• Use of Search Engine Optimization (SEO) principles. Where are the lines of
+code that implement SEO?
+
+I have added alt text to every image in my website. Along with mobile compatability through a small enough width detected.
+as seen on lines 29, 34, 39, and 44 from cast.html for the alt text. Lines 288+ in CSS for the media check on width.
+
+• Mobile friendly and/or fluid layout for different screen sizes. What lines and
+what files?
+
+Yes it is mobile friendly with fluid layout. 
+trobbioTheater.css lines 288 through 361
+
+• HTML and CSS passes validation test at W3Schools. You will need to include
+all of your screenshots of the HTML and CSS validations.
+
+yes they do
+
+• JavaScript enhanced with at least one of your pages using textboxes and/or
+checkboxes or option buttons. This can be similar to what we have done in class
+or some other substantive enhancement using JavaScript that demonstrates
+some dynamic use of your page. State where the code is located.
+
+There are text boxes in the contact.html page and there is an interactive button on tormented.html

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="trobbioTheater.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Trobbio's Theater</title>
+    </head>
+    <body class="corrupted">
+        <div id="tWrapper">
+        <header>
+            <h1><a href="index.html">Pain, Anguish and Misery</a></h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="showtimes.html">Showtimes</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="cast.html">Cast</a></li>
+                <li><a href="contact.html">Fan Club</a></li>
+            </ul>
+        </nav>
+        <main id="tormentedMain">
+            <h1 id="startTheShow"></h1>
+            <div id="tTormented"></div>
+            <h2>Welcome to the end times let us sorrow together!</h2>
+            <p>The world may be falling apart around us but that doesn't mean the show has to end. Nay it must continue and I TROBBIO! Shall continue that show for you!<br>
+                Prepare for the Show of your Lifetime.</p>
+                <button id="finale">Start the Show?</button>
+        </main>
+        <footer>
+            <p id="nospace">All art assets belong to Team Cherry.</p>
+        </footer>
+        </div>
+        <script>
+            const btn = document.getElementById("finale");
+            const msg = document.getElementById("startTheShow");
+
+            btn.addEventListener("click", function(){
+                msg.textContent = "Very Well! Let The Show Begin!";
+
+                btn.disabled = true;
+
+                setTimeout(function() {
+                    window.location.href = "https://www.youtube.com/watch?v=NG824icvVC0"
+                }, 5000);
+            });
+        </script>
+    </body>
+</html>
